@@ -1,0 +1,55 @@
+.content-body { padding: 32px; flex: 1; }
+.detail-header-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; gap: 16px; }
+.header-left { display: flex; align-items: center; gap: 16px; }
+.btn-back { width: 42px; height: 42px; border-radius: 50%; background-color: #f1f5f9; color: var(--text-main); display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 14px; }
+.header-text h2 { font-size: 24px; font-weight: 800; color: var(--text-main); margin-bottom: 2px; }
+.header-text p { font-size: 13px; color: var(--text-muted); }
+.btn-booking-primary {
+    background-color: var(--primary-yellow); color: #000000; padding: 12px 24px; border-radius: var(--radius-sm);
+    font-size: 13.5px; font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+}
+
+.lab-overview-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; margin-bottom: 32px; }
+.lab-hero-card { border-radius: var(--radius-md); overflow: hidden; background-color: #262a2e; display: flex; flex-direction: column; }
+.hero-image-placeholder { height: 280px; background-color: #cfd4dc; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #78716c; font-size: 11px; font-weight: 800; gap: 10px; }
+.hero-icon-box { width: 32px; height: 32px; border: 2px stroke #a8a29e; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.hero-banner-info { padding: 24px 28px; background-color: #262a2e; color: #ffffff; }
+.badge-row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.badge-tag-yellow { background-color: var(--primary-yellow); color: #000000; font-size: 10px; font-weight: 800; padding: 4px 10px; border-radius: 4px; }
+.badge-tag-dark { background-color: rgba(255, 255, 255, 0.15); color: #ffffff; font-size: 10px; font-weight: 700; padding: 4px 10px; border-radius: 4px; }
+.lab-main-title { font-size: 24px; font-weight: 800; margin-bottom: 12px; line-height: 1.3; }
+.lab-meta-info { display: flex; align-items: center; gap: 24px; font-size: 12px; color: #94a3b8; }
+.lab-meta-info span { display: flex; align-items: center; gap: 6px; }
+
+.lab-description-card { background-color: #f1f3f5; border-radius: var(--radius-md); padding: 24px; display: flex; flex-direction: column; }
+.desc-card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.desc-card-head h3 { font-size: 16px; font-weight: 800; color: var(--text-main); }
+.desc-text { font-size: 12.5px; color: #475569; line-height: 1.6; margin-bottom: 20px; }
+.divider-line { border: none; border-top: 1px solid #cbd5e1; margin-bottom: 20px; }
+.rules-heading { font-size: 10px; font-weight: 800; color: #64748b; margin-bottom: 12px; }
+.rules-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.rules-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 11.5px; color: var(--text-main); }
+.check-icon { font-size: 11px; color: #64748b; margin-top: 2px; }
+
+.schedule-section { margin-bottom: 32px; }
+.schedule-tab-header { border-bottom: 1px solid var(--border-color); margin-bottom: 20px; display: flex; }
+.tab-item { padding: 10px 4px 14px 4px; font-size: 14px; font-weight: 700; color: var(--text-main); position: relative; }
+.tab-item.active::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 3px; background-color: var(--primary-yellow); }
+
+.schedule-card-box { background-color: #ffffff; border-radius: var(--radius-md); padding: 24px; border: 1px solid var(--border-color); }
+.schedule-box-title { font-size: 15px; font-weight: 800; color: var(--text-main); margin-bottom: 20px; }
+.schedule-list { display: flex; flex-direction: column; gap: 12px; }
+.schedule-item { border: 1px solid #fde68a; border-radius: var(--radius-sm); padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; }
+.schedule-time { font-size: 12.5px; font-weight: 600; color: var(--text-muted); width: 140px; }
+.schedule-detail { flex: 1; padding: 0 16px; }
+.session-title { font-size: 13.5px; font-weight: 700; color: var(--text-main); margin-bottom: 2px; }
+.session-instructor { font-size: 11.5px; color: var(--text-muted); }
+.badge-status { padding: 6px 14px; border-radius: 16px; font-size: 11px; font-weight: 700; }
+.badge-upcoming { border: 1px solid var(--primary-yellow); color: #d99c00; }
+.badge-ongoing { background-color: #dcfce7; color: #166534; }
+
+@media (max-width: 992px) {
+    .lab-overview-grid { grid-template-columns: 1fr; }
+    .detail-header-row { flex-direction: column; align-items: flex-start; }
+    .btn-booking-primary { width: 100%; justify-content: center; }
+}

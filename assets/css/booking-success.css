@@ -1,0 +1,203 @@
+.content-body.success-body {
+    padding: 40px 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-card {
+    background-color: #ffffff;
+    border-radius: var(--radius-md);
+    padding: 40px 48px;
+    width: 100%;
+    max-width: 580px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+    margin-bottom: 36px;
+}
+
+.success-icon-wrapper {
+    width: 32px;
+    height: 32px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #16a34a;
+    font-size: 24px;
+}
+
+.success-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.success-subtitle {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.booking-code-box {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--text-main);
+    margin-bottom: 12px;
+}
+
+.success-note {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+}
+
+.success-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.btn-primary-action {
+    background-color: var(--primary-yellow);
+    color: #000000;
+    padding: 12px 28px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.btn-primary-action:hover {
+    background-color: var(--primary-yellow-hover);
+}
+
+.btn-secondary-action {
+    background-color: #ffffff;
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 12px 28px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.btn-secondary-action:hover {
+    background-color: #f4f4f5;
+}
+
+.eticket-info {
+    font-size: 11px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+/* SECTION APA YANG TERJADI SELANJUTNYA */
+.next-steps-container {
+    text-align: center;
+}
+
+.next-steps-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 14px;
+}
+
+.next-steps-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+@media (max-width: 640px) {
+    .success-card {
+        padding: 28px 20px;
+    }
+
+    .success-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-primary-action, .btn-secondary-action {
+        width: 100%;
+    }
+
+    .booking-code-box {
+        font-size: 26px;
+    }
+}
+
+/* Pada assets/css/booking-success.css */
+.success-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 140px);
+}
+
+.success-card-clean {
+    width: 100%;
+    max-width: 680px;
+    background: #FFFFFF;
+    border: 1px solid #F1F3F5;
+    border-radius: 16px;
+    padding: 64px 32px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(17, 24, 39, 0.03);
+}
+
+.success-check-clean {
+    font-size: 28px;
+    color: #16A34A;
+    margin-bottom: 18px;
+}
+
+.success-title-clean {
+    margin: 0 0 24px;
+    font-size: 26px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.btn-lihat-status-clean {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    padding: 0 24px;
+    border-radius: 8px;
+    background: #F5C400;
+    color: #111827;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.15s ease;
+}
+
+.btn-lihat-status-clean:hover {
+    background: #E0B200;
+}
+
+.success-note-clean {
+    margin: 16px 0 0;
+    font-size: 12px;
+    color: #9CA3AF;
+}

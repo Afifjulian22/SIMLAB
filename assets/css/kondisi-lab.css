@@ -1,0 +1,365 @@
+.main-wrapper {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-body {
+    padding: 28px 32px 36px;
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+}
+
+.kondisi-flash {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.flash-icon-wrap {
+    font-size: 18px;
+    line-height: 1.2;
+    margin-top: 1px;
+    flex-shrink: 0;
+}
+
+.flash-content-wrap strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 2px;
+}
+
+.flash-content-wrap p {
+    margin: 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.45;
+}
+
+.flash-meta-tag {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.75);
+}
+
+.kondisi-flash.is-success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.kondisi-flash.is-error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+.kondisi-flash.is-info {
+    background: #fef9c3;
+    color: #854d0e;
+    border: 1px solid #fde047;
+}
+
+.kondisi-header-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.kondisi-title-box h2 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text-main);
+}
+
+.kondisi-title-box p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.kondisi-section {
+    margin-bottom: 24px;
+}
+
+.section-heading-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.heading-accent-bar {
+    width: 3px;
+    height: 18px;
+    border-radius: 2px;
+    background: var(--primary-yellow);
+    display: inline-block;
+}
+
+.section-heading-bar h3 {
+    margin: 0;
+    font-size: 15.5px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.usage-info-panel {
+    background: #f2f1ed;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.usage-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.usage-field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.usage-field-group label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.usage-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: 8px;
+    border: 1px solid #d8d5ce;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-main);
+    outline: none;
+}
+
+.usage-input:focus {
+    border-color: var(--primary-yellow);
+}
+
+.notes-checklist-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.catatan-card {
+    background: #ffffff;
+    border: 1px solid #e5e2dc;
+    border-radius: 12px;
+    padding: 18px 20px;
+    min-height: 235px;
+    display: flex;
+}
+
+.catatan-card textarea {
+    width: 100%;
+    height: 100%;
+    min-height: 195px;
+    border: none;
+    resize: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-main);
+    outline: none;
+}
+
+.catatan-card textarea::placeholder {
+    color: #9ca3af;
+}
+
+.utilities-card {
+    background: #f2f1ed;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.utilities-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.utilities-star {
+    color: #eab308;
+    font-size: 11px;
+}
+
+.utilities-head h4 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.utilities-sub {
+    margin: 0 0 16px;
+    font-size: 11.5px;
+    color: var(--text-muted);
+}
+
+.checklist-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.utility-check-item {
+    position: relative;
+    background: #f9f8f6;
+    border-radius: 8px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.utility-check-item input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.custom-check-box {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 1.5px solid #cbd5e1;
+    background: #ffffff;
+    color: #ffffff;
+    font-size: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.15s ease;
+}
+
+.utility-check-item input[type="checkbox"]:checked + .custom-check-box {
+    background: #eab308;
+    border-color: #eab308;
+    color: #ffffff;
+}
+
+.utility-label-text {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.kondisi-divider {
+    height: 1px;
+    background: #e5e2dc;
+    margin: 24px 0 22px;
+}
+
+.kondisi-footer-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-kondisi-cancel {
+    min-width: 148px;
+    height: 42px;
+    padding: 0 24px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-kondisi-cancel:hover {
+    background: #f9fafb;
+}
+
+.btn-kondisi-submit {
+    min-width: 172px;
+    height: 42px;
+    padding: 0 24px;
+    border-radius: 8px;
+    border: none;
+    background: var(--primary-yellow);
+    color: #111827;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-kondisi-submit:hover {
+    background: #e0b200;
+}
+
+.submit-circle-icon {
+    font-size: 12px;
+    color: #111827;
+    display: inline-flex;
+    align-items: center;
+}
+
+@media (max-width: 1024px) {
+    .usage-grid-3,
+    .notes-checklist-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .content-body {
+        padding: 20px 16px 28px;
+    }
+
+    .kondisi-footer-actions {
+        flex-direction: column;
+    }
+
+    .btn-kondisi-cancel,
+    .btn-kondisi-submit {
+        width: 100%;
+    }
+}

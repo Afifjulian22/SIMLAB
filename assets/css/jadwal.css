@@ -1,0 +1,469 @@
+.main-wrapper {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-body {
+    padding: 28px 32px 36px;
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+}
+
+.page-header-row {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.header-text h2 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text-main);
+}
+
+.header-text p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.btn-new-booking {
+    height: 40px;
+    padding: 0 18px;
+    border-radius: 8px;
+    background: var(--primary-yellow);
+    color: #111827;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.btn-new-booking:hover {
+    background: #e0b200;
+}
+
+.jadwal-layout {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.left-jadwal-column {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+.calendar-card {
+    background: #eae7e1;
+    border-radius: var(--radius-md);
+    padding: 20px;
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.calendar-header h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.calendar-nav-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cal-arrow-btn,
+.month-arrow {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 11px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.cal-arrow-btn:hover,
+.month-arrow:hover {
+    background: rgba(0, 0, 0, 0.06);
+    color: var(--text-main);
+}
+
+.calendar-month-selector {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.current-month-year {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+    text-align: center;
+}
+
+.day-name {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-muted);
+    padding: 4px 0 8px;
+}
+
+.day-num {
+    height: 32px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-main);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease;
+}
+
+a.day-num:hover {
+    background: rgba(245, 196, 0, 0.25);
+}
+
+.day-num.muted {
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+.day-num.active {
+    background: var(--primary-yellow);
+    color: #111827;
+    font-weight: 800;
+}
+
+.notes-card {
+    background: #fef9e7;
+    border: 1px solid #fde68a;
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+}
+
+.notes-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.notes-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 2px solid #d97706;
+    display: inline-block;
+}
+
+.notes-head h4 {
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #92400e;
+}
+
+.notes-text {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.55;
+    color: #78350f;
+}
+
+.right-jadwal-column {
+    background: #f5f4f0;
+    border-radius: var(--radius-md);
+    padding: 22px 24px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.agenda-section-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.agenda-title-box h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.agenda-title-box p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.agenda-search-input {
+    position: relative;
+    width: 210px;
+}
+
+.agenda-search-input i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.agenda-search-input input {
+    width: 100%;
+    height: 36px;
+    padding: 0 12px 0 34px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    color: var(--text-main);
+    outline: none;
+}
+
+.agenda-search-input input:focus {
+    border-color: var(--primary-yellow);
+}
+
+.agenda-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.agenda-card {
+    background: #ffffff;
+    border: 1px solid #eceae4;
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.agenda-thumb {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    background: #e5e7eb;
+    color: #6b7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.agenda-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.agenda-title {
+    margin: 0 0 4px;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.agenda-location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.agenda-location i {
+    font-size: 7px;
+    color: #9ca3af;
+}
+
+.agenda-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 8px;
+    border-top: 1px solid #f3f4f6;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.agenda-meta i {
+    font-size: 9px;
+    margin-right: 4px;
+    color: #9ca3af;
+}
+
+.badge-agenda {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.badge-agenda.approved {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-agenda.pending {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.agenda-empty-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 28px;
+    text-align: center;
+}
+
+.agenda-empty-card p {
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+}
+
+.btn-reset-agenda {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: var(--primary-yellow);
+    color: #111827;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.quick-filter-grid {
+    width: 100%;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.filter-card {
+    background: #f5f4f0;
+    border: 1px solid #e7e5df;
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 12.5px;
+    font-weight: 700;
+    transition: all 0.15s ease;
+}
+
+.filter-card i {
+    color: #d97706;
+    font-size: 13px;
+}
+
+.filter-card:hover,
+.filter-card.active {
+    background: #fef9e7;
+    border-color: var(--primary-yellow);
+}
+
+@media (max-width: 1024px) {
+    .jadwal-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .content-body {
+        padding: 20px 16px 28px;
+    }
+
+    .quick-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .agenda-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+.btn-logbook-jadwal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 8px;
+    padding: 7px 11px;
+    border-radius: 7px;
+    background: #fff7df;
+    color: #946900;
+    border: 1px solid #f0d88f;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.btn-logbook-jadwal:hover {
+    background: #fce9b2;
+}

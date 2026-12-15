@@ -1,0 +1,490 @@
+
+/*
+ * TEMA OPSI B - Emas + Coklat
+ * Versi: Gradasi Halus + Pola Geometris
+ * ---------------------------------------------------------------
+ * 60% Dominan  : #FFFCF5 -> #F8F1E4, #FFFFFF
+ * 25% Sekunder : #6B4F3A -> #4A3728
+ * 10% Aksen    : #FFD84D -> #F5C400 -> #E0B200
+ * 5% Status    : Hijau, merah, kuning
+ * ---------------------------------------------------------------
+ */
+
+:root {
+    /* WARNA DOMINAN */
+    --bg-main: #FFFCF5;
+    --bg-main-soft: #F8F1E4;
+    --card-bg: #FFFFFF;
+    --card-bg-soft: #FFFDF8;
+
+    /* WARNA SIDEBAR */
+    --bg-sidebar: #6B4F3A;
+    --bg-sidebar-deep: #4A3728;
+    --bg-tile: #EDE0CE;
+    --border-light: #DCC8AC;
+    --border-row: #EDE0CE;
+
+    /* WARNA AKSEN */
+    --gold-primary: #F5C400;
+    --gold-light: #FFD84D;
+    --gold-hover: #E0B200;
+    --gold-deep: #C99500;
+    --accent-ink: #1F1A17;
+
+    /* STATUS */
+    --status-green: #15803D;
+    --status-green-bg: #DCFCE7;
+    --status-amber: #B45309;
+    --status-amber-bg: #FEF3C7;
+    --status-red: #B91C1C;
+    --status-red-bg: #FEE2E2;
+
+    /* TEKS */
+    --text-dark: #4A3728;
+    --text-muted: #7A6353;
+    --text-soft: #9C8877;
+    --text-on-dark: #FFFDF8;
+
+    /* KOMPATIBILITAS */
+    --primary-yellow: #F5C400;
+    --primary-yellow-hover: #E0B200;
+    --sidebar-bg: #6B4F3A;
+    --body-bg: #FFFCF5;
+    --text-main: #4A3728;
+    --text-light: #9C8877;
+    --border-color: #DCC8AC;
+    --auth-bg: #FFFCF5;
+    --hero-bg: #4A3728;
+    --gold: #F5C400;
+    --border-input: #DCC8AC;
+
+    /* GRADASI */
+    --gradient-page: linear-gradient(
+        135deg,
+        #FFFCF5 0%,
+        #FBF6EC 55%,
+        #F8F1E4 100%
+    );
+
+    --gradient-card: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #FFFDF8 100%
+    );
+
+    --gradient-sidebar: linear-gradient(
+        160deg,
+        #6B4F3A 0%,
+        #5C4231 48%,
+        #4A3728 100%
+    );
+
+    --gradient-hero: linear-gradient(
+        155deg,
+        #6B4F3A 0%,
+        #4A3728 62%,
+        #3A2A1E 100%
+    );
+
+    --gradient-gold: linear-gradient(
+        135deg,
+        #FFD84D 0%,
+        #F5C400 48%,
+        #E0B200 100%
+    );
+
+    --gradient-gold-hover: linear-gradient(
+        135deg,
+        #F5C400 0%,
+        #E0B200 55%,
+        #C99500 100%
+    );
+
+    /* POLA GEOMETRIS */
+    --pattern-dots: radial-gradient(
+        rgba(107, 79, 58, 0.07) 1px,
+        transparent 1.2px
+    );
+
+    --pattern-weave:
+        repeating-linear-gradient(
+            135deg,
+            rgba(255, 253, 248, 0.045) 0 1px,
+            transparent 1px 14px
+        ),
+        repeating-linear-gradient(
+            45deg,
+            rgba(74, 55, 40, 0.07) 0 1px,
+            transparent 1px 14px
+        );
+
+    --pattern-card-sheen: linear-gradient(
+        180deg,
+        rgba(245, 196, 0, 0.075) 0,
+        rgba(245, 196, 0, 0) 110px
+    );
+}
+
+/* =========================================
+   LATAR HALAMAN
+========================================= */
+
+body,
+body.simlab-user-body,
+.app-layout,
+.main-wrapper,
+.content-body,
+.simlab-main,
+.simlab-content {
+    background-color: var(--bg-main) !important;
+    background-image: var(--pattern-dots), var(--gradient-page) !important;
+    background-size: 22px 22px, cover !important;
+    background-attachment: fixed, fixed !important;
+    color: var(--text-dark) !important;
+}
+
+/* =========================================
+   KARTU UMUM
+========================================= */
+
+[class*="card"],
+[class*="widget"],
+[class*="table-card"],
+[class*="panel"] {
+    background-color: var(--card-bg) !important;
+    background-image:
+        var(--pattern-card-sheen),
+        var(--gradient-card) !important;
+    border-color: var(--border-light) !important;
+}
+
+/* =========================================
+   SIDEBAR COKELAT
+========================================= */
+
+.sidebar,
+.simlab-sidebar {
+    background-color: var(--bg-sidebar) !important;
+    background-image:
+        var(--pattern-weave),
+        var(--gradient-sidebar) !important;
+    border-color: var(--bg-sidebar-deep) !important;
+    color: var(--text-on-dark) !important;
+}
+
+/* Warna putih hanya untuk header dan menu sidebar.
+   Kartu profil memiliki aturan warna tersendiri. */
+
+.sidebar .sidebar-header *,
+.sidebar .sidebar-menu *,
+.simlab-sidebar .sidebar-header *,
+.simlab-sidebar .sidebar-menu * {
+    color: var(--text-on-dark) !important;
+}
+
+/* Menu aktif dan hover */
+
+.sidebar-menu li.active a,
+.sidebar-menu a:hover,
+.sidebar-nav li.active a,
+.sidebar-nav li a:hover {
+    background-color: transparent !important;
+    background-image: linear-gradient(
+        90deg,
+        rgba(245, 196, 0, 0.24),
+        rgba(245, 196, 0, 0.06)
+    ) !important;
+    color: var(--text-on-dark) !important;
+    border-left: 3px solid var(--gold-primary) !important;
+    border-radius: 0 8px 8px 0;
+}
+
+/* =========================================
+   PROFIL SIDEBAR ADMIN DAN USER
+========================================= */
+
+.sidebar .sidebar-footer,
+.simlab-sidebar .sidebar-footer {
+    padding: 16px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.15) !important;
+    background: transparent !important;
+}
+
+.sidebar .user-profile-card,
+.simlab-sidebar .user-profile-card {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+    padding: 12px !important;
+    background-color: #FFFFFF !important;
+    background-image: none !important;
+    border: 1px solid #E4E4E7 !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+}
+
+.sidebar .user-profile-card .avatar-circle,
+.simlab-sidebar .user-profile-card .avatar-circle {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    border-radius: 50% !important;
+    background-color: #F4F4F5 !important;
+    background-image: none !important;
+    color: #71717A !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+}
+
+.sidebar .user-profile-card .avatar-circle i,
+.simlab-sidebar .user-profile-card .avatar-circle i {
+    color: #71717A !important;
+}
+
+.sidebar .user-profile-card .user-info,
+.simlab-sidebar .user-profile-card .user-info {
+    display: flex !important;
+    flex-direction: column !important;
+    min-width: 0 !important;
+    gap: 3px !important;
+}
+
+.sidebar .user-profile-card .user-info strong,
+.simlab-sidebar .user-profile-card .user-info strong {
+    color: #18181B !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+}
+
+.sidebar .user-profile-card .user-info span,
+.simlab-sidebar .user-profile-card .user-info span {
+    color: #71717A !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+}
+
+/* =========================================
+   TILE DAN STATISTIK
+========================================= */
+
+[class*="tile"],
+[class*="stat-box"] {
+    background-color: var(--bg-tile) !important;
+    background-image:
+        repeating-linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.35) 0 1px,
+            transparent 1px 12px
+        ),
+        linear-gradient(
+            135deg,
+            var(--bg-tile) 0%,
+            #E3D3BC 100%
+        ) !important;
+    border-color: var(--border-light) !important;
+}
+
+/* =========================================
+   HERO LOGIN
+========================================= */
+
+.auth-hero {
+    background-color: var(--hero-bg) !important;
+    background-image:
+        var(--pattern-weave),
+        var(--gradient-hero) !important;
+    color: var(--text-on-dark) !important;
+}
+
+/* =========================================
+   TOMBOL EMAS
+========================================= */
+
+.brand-badge,
+.logo-icon,
+.btn-primary-action,
+.btn-masuk-gold,
+.btn-buat-booking,
+.btn-create-booking,
+.btn-submit-final,
+.btn-save,
+.btn-save-pref,
+.btn-save-settings,
+.btn-add-note,
+.btn-download-eticket,
+.btn-send-pic,
+.btn-export-yellow,
+.btn-select-lab,
+.btn-booking-primary,
+.btn-save-approve,
+.btn-logout-yellow,
+.btn-mark-all-read,
+.btn-approve-full,
+.btn-kondisi-submit {
+    background-color: var(--gold-primary) !important;
+    background-image: var(--gradient-gold) !important;
+    color: var(--accent-ink) !important;
+    border-color: var(--gold-deep) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        0 4px 14px rgba(224, 178, 0, 0.22) !important;
+}
+
+.brand-badge:hover,
+.logo-icon:hover,
+.btn-primary-action:hover,
+.btn-masuk-gold:hover,
+.btn-buat-booking:hover,
+.btn-create-booking:hover,
+.btn-submit-final:hover,
+.btn-save:hover,
+.btn-save-pref:hover,
+.btn-save-settings:hover,
+.btn-add-note:hover,
+.btn-download-eticket:hover,
+.btn-send-pic:hover,
+.btn-export-yellow:hover,
+.btn-select-lab:hover,
+.btn-booking-primary:hover,
+.btn-save-approve:hover,
+.btn-logout-yellow:hover,
+.btn-mark-all-read:hover,
+.btn-approve-full:hover,
+.btn-kondisi-submit:hover {
+    background-color: var(--gold-hover) !important;
+    background-image: var(--gradient-gold-hover) !important;
+    color: var(--accent-ink) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        0 6px 18px rgba(201, 149, 0, 0.3) !important;
+}
+
+/* =========================================
+   GARIS AKSEN
+========================================= */
+
+.section-title::after,
+.widget-title::after,
+.card-header::after {
+    background: var(--gradient-gold);
+}
+
+/* =========================================
+   STATUS
+========================================= */
+
+[class*="badge-approved"],
+[class*="is-disetujui"],
+[class*="is-approved"],
+[class*="status-tag-green"] {
+    background-color: var(--status-green-bg) !important;
+    background-image: linear-gradient(
+        135deg,
+        #E7FBE9,
+        #D1FAE5
+    ) !important;
+    color: var(--status-green) !important;
+    border-color: #BBF7D0 !important;
+}
+
+[class*="badge-pending"],
+[class*="is-pending"] {
+    background-color: var(--status-amber-bg) !important;
+    background-image: linear-gradient(
+        135deg,
+        #FFFBEB,
+        #FEF0C7
+    ) !important;
+    color: var(--status-amber) !important;
+    border-color: #FDE68A !important;
+}
+
+[class*="badge-rejected"],
+[class*="badge-ditolak"],
+[class*="is-ditolak"],
+[class*="is-rejected"] {
+    background-color: var(--status-red-bg) !important;
+    background-image: linear-gradient(
+        135deg,
+        #FEF2F2,
+        #FDE1E1
+    ) !important;
+    color: var(--status-red) !important;
+    border-color: #FECACA !important;
+}
+
+/* =========================================
+   UKURAN FONT GLOBAL SIMLAB
+========================================= */
+
+body {
+    font-size: 15px;
+}
+
+h1 {
+    font-size: 27px !important;
+}
+
+h2 {
+    font-size: 22px !important;
+}
+
+h3 {
+    font-size: 19px !important;
+}
+
+h4 {
+    font-size: 17px !important;
+}
+
+p,
+li,
+label {
+    font-size: 15px;
+}
+
+table th,
+table td {
+    font-size: 14px !important;
+}
+
+input,
+select,
+textarea {
+    font-size: 14px !important;
+}
+
+button,
+.btn,
+[class*="btn-"] {
+    font-size: 14px !important;
+}
+
+[class*="card-title"],
+[class*="section-title"],
+[class*="widget-title"],
+[class*="page-title"] {
+    font-size: 19px !important;
+}
+
+[class*="description"],
+[class*="subtitle"],
+[class*="desc"] {
+    font-size: 14px !important;
+}
+
+[class*="badge"],
+[class*="status-tag"],
+[class*="status-badge"] {
+    font-size: 13px !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    font-size: 14px;
+}

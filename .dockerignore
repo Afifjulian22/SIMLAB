@@ -1,0 +1,5 @@
+.git
+*.sql
+vendor
+node_modules
+.DS_Store

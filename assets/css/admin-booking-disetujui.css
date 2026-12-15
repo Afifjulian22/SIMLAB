@@ -1,0 +1,281 @@
+.content-body {
+    padding: 32px;
+    flex: 1;
+}
+
+.approved-flash {
+    padding: 12px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.page-header-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.header-text h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.header-text p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+}
+
+.badge-approved-auto {
+    background-color: #dcfce7;
+    color: #16a34a;
+    font-size: 10.5px;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 12px;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+}
+
+.success-hero-card {
+    background-color: #ffffff;
+    border-radius: var(--radius-md);
+    padding: 40px 32px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 28px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.success-icon-check {
+    width: 32px;
+    height: 32px;
+    color: #16a34a;
+    font-size: 24px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.hero-subtitle {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.hero-booking-id {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text-main);
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+}
+
+.hero-action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 380px;
+    justify-content: center;
+}
+
+.btn-download-eticket {
+    flex: 1;
+    background-color: var(--primary-yellow);
+    color: #000000;
+    padding: 12px 20px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: background 0.2s ease;
+    text-align: center;
+}
+
+.btn-download-eticket:hover {
+    background-color: var(--primary-yellow-hover);
+}
+
+.btn-send-pic {
+    width: 100%;
+    background-color: #ffffff;
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 12px 20px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-send-pic:hover {
+    background-color: #f4f4f5;
+}
+
+.booking-detail-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 16px;
+}
+
+.detail-card {
+    background-color: #ffffff;
+    border-radius: var(--radius-md);
+    padding: 24px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    min-width: 0;
+}
+
+.detail-card h3 {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 18px;
+}
+
+.data-row-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.data-row-item {
+    display: flex;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 13px;
+}
+
+.data-row-item:last-child {
+    border-bottom: none;
+}
+
+.data-label {
+    width: 160px;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    flex-shrink: 0;
+}
+
+.data-value {
+    color: var(--text-main);
+}
+
+.timeline-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    padding-left: 6px;
+    margin-bottom: 24px;
+}
+
+.timeline-vertical::before {
+    content: '';
+    position: absolute;
+    left: 9px;
+    top: 6px;
+    bottom: 6px;
+    width: 2px;
+    background-color: #e2e8f0;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    position: relative;
+}
+
+.timeline-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #d97706;
+    border-radius: 50%;
+    margin-top: 5px;
+    z-index: 1;
+    flex-shrink: 0;
+}
+
+.timeline-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.timeline-info strong {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.timeline-info span {
+    font-size: 11px;
+    color: var(--text-light);
+}
+
+.timeline-subnote {
+    font-size: 11.5px;
+    color: var(--text-light);
+}
+
+.bottom-note-text {
+    font-size: 11.5px;
+    color: var(--text-light);
+}
+
+@media (max-width: 1024px) {
+    .booking-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header-row {
+        flex-direction: column;
+    }
+
+    .hero-action-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-download-eticket, .btn-send-pic {
+        width: 100%;
+    }
+
+    .data-row-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .data-label {
+        width: 100%;
+    }
+}

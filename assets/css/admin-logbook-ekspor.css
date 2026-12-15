@@ -1,0 +1,225 @@
+.content-body {
+    padding: 32px;
+    flex: 1;
+}
+
+.page-header-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.header-text h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.header-text p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+}
+
+.btn-cancel-top {
+    background-color: #ffffff;
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 10px 28px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.btn-cancel-top:hover {
+    background-color: #f4f4f5;
+}
+
+.export-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.export-card {
+    background-color: #ffffff;
+    border-radius: var(--radius-md);
+    padding: 32px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-avatar-badge {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.badge-blue {
+    background-color: #eff6ff;
+    color: #2563eb;
+}
+
+.badge-yellow {
+    background-color: #fef9c3;
+    color: #ca8a04;
+}
+
+.export-title {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.export-desc {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.export-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.export-feature-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bullet-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #a1a1aa;
+}
+
+.format-chips-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.format-chip {
+    padding: 7px 16px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    background-color: #f4f4f5;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.format-chip.active {
+    background-color: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+    color: #000000;
+    font-weight: 800;
+}
+
+.format-chip:hover:not(.active) {
+    background-color: #e4e4e7;
+}
+
+.btn-export-outline {
+    width: 100%;
+    background-color: #ffffff;
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 13px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: auto;
+}
+
+.btn-export-outline:hover {
+    background-color: #f4f4f5;
+}
+
+.btn-export-yellow {
+    width: 100%;
+    background-color: var(--primary-yellow);
+    color: #000000;
+    border: none;
+    padding: 13px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: auto;
+}
+
+.btn-export-yellow:hover {
+    background-color: var(--primary-yellow-hover);
+}
+
+.export-info-banner {
+    background-color: #fef3c7;
+    border: 1px solid #fde68a;
+    border-radius: var(--radius-md);
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+
+.export-info-banner strong {
+    font-size: 13px;
+    font-weight: 800;
+    color: #92400e;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.export-info-banner p {
+    font-size: 12px;
+    color: #78350f;
+}
+
+.last-export-note {
+    font-size: 11.5px;
+    color: var(--text-light);
+}
+
+@media (max-width: 900px) {
+    .export-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header-row {
+        flex-direction: column;
+    }
+    .btn-cancel-top {
+        width: 100%;
+        text-align: center;
+    }
+}

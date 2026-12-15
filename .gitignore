@@ -1,0 +1,6 @@
+.git/
+*.sql
+backup_database_sebelum_cleanup.sql
+.DS_Store
+node_modules/
+vendor/

@@ -1,0 +1,484 @@
+.content-body {
+    padding: 32px;
+    flex: 1;
+}
+
+.page-header-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.header-text h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.header-text p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    max-width: 680px;
+}
+
+.top-actions-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.btn-secondary-action {
+    background-color: #ffffff;
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 11px 20px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.btn-secondary-action:hover {
+    background-color: #f4f4f5;
+}
+
+.logbook-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background-color: #f4f4f5;
+    border-radius: var(--radius-md);
+    padding: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.stat-icon-square {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.icon-yellow {
+    background-color: #fef08a;
+    color: #854d0e;
+}
+
+.icon-orange {
+    background-color: #ffedd5;
+    color: #ea580c;
+}
+
+.stat-top-info {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.stat-label {
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--text-light);
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.stat-value {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text-main);
+    line-height: 1.2;
+}
+
+.logbook-main-card {
+    background-color: #f4f4f5;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.logbook-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.header-left h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 2px;
+}
+
+.header-left p {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.header-filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-search-input {
+    position: relative;
+    width: 240px;
+}
+
+.filter-search-input i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: var(--text-light);
+}
+
+.filter-search-input input {
+    width: 100%;
+    padding: 9px 14px 9px 36px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.filter-select {
+    padding: 9px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    color: var(--text-muted);
+    background-color: #ffffff;
+    outline: none;
+    cursor: pointer;
+}
+
+.btn-logbook-apply {
+    padding: 9px 14px;
+    border-radius: var(--radius-sm);
+    border: none;
+    background-color: var(--primary-yellow);
+    color: #000000;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.btn-logbook-reset {
+    padding: 9px 12px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    background-color: #ffffff;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.logbook-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.logbook-table th {
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--border-color);
+    background-color: #ffffff;
+}
+
+.logbook-table td {
+    padding: 16px 18px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 12.5px;
+    color: var(--text-main);
+    vertical-align: middle;
+}
+
+.logbook-table tr:last-child td {
+    border-bottom: none;
+}
+
+.log-id {
+    font-size: 11.5px;
+    color: var(--text-light);
+    font-weight: 600;
+}
+
+.time-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 11.5px;
+    color: var(--text-muted);
+}
+
+.time-cell i {
+    font-size: 10px;
+    color: var(--text-light);
+    margin-right: 4px;
+}
+
+.user-cell strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.user-cell span {
+    font-size: 11px;
+    color: var(--text-light);
+}
+
+.lab-pill-tag {
+    background-color: #e4e4e7;
+    color: var(--text-main);
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.empty-dash {
+    color: var(--text-light);
+}
+
+.activity-text {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.badge-status {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 10.5px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.status-user {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.status-admin {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.logbook-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.pagination-buttons {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.page-btn {
+    min-width: 30px;
+    height: 30px;
+    padding: 0 8px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+    color: var(--text-main);
+    font-size: 12px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.page-btn.active {
+    background-color: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+    color: #000000;
+    font-weight: 800;
+}
+
+.page-btn:hover:not(.active) {
+    background-color: #f4f4f5;
+}
+
+.logbook-bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.info-card {
+    background-color: #f4f4f5;
+    border-radius: var(--radius-md);
+    padding: 24px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+}
+
+.info-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.icon-asterisk {
+    color: #d97706;
+    font-size: 12px;
+}
+
+.icon-alert {
+    color: #d97706;
+    font-size: 14px;
+}
+
+.info-card-header h4 {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.info-card-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.info-card-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 14px;
+}
+
+.link-yellow {
+    font-size: 12px;
+    font-weight: 800;
+    color: #d97706;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.link-yellow:hover {
+    color: #b45309;
+}
+
+.btn-detail-link {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-main);
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.btn-detail-link:hover {
+    color: #d97706;
+    background-color: #f4f4f5;
+}
+
+@media (max-width: 1024px) {
+    .logbook-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .logbook-stats-grid, .logbook-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header-row {
+        flex-direction: column;
+    }
+
+    .top-actions-group {
+        width: 100%;
+    }
+
+    .btn-secondary-action {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .logbook-card-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-search-input, .filter-select {
+        width: 100%;
+    }
+
+    .logbook-card-footer {
+        flex-direction: column;
+        gap: 14px;
+    }
+}

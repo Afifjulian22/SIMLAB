@@ -1,0 +1,506 @@
+/* ==========================================================================
+   CONTENT BODY & DIRECTORY HEADER
+   ========================================================================== */
+.main-wrapper {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-body {
+    padding: 32px;
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+}
+
+.directory-header {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.directory-header h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.directory-header p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 780px;
+}
+
+/* ==========================================================================
+   FILTER BAR CARD & CHIPS
+   ========================================================================== */
+.filter-bar-card {
+    width: 100%;
+    background-color: #eae7e1;
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-search-input {
+    position: relative;
+    flex: 1;
+    min-width: 260px;
+}
+
+.filter-search-input i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+.filter-search-input input {
+    width: 100%;
+    padding: 10px 14px 10px 38px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    font-size: 12.5px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.filter-chips {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.chip-btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-main);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+}
+
+.chip-btn i {
+    font-size: 7px;
+}
+
+.chip-btn.active {
+    background-color: var(--text-main);
+    color: #ffffff;
+    border-color: var(--text-main);
+}
+
+/* ==========================================================================
+   RESULTS COUNTER HEADER
+   ========================================================================== */
+.results-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.results-count {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.dot-indicator {
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary-yellow);
+    border-radius: 50%;
+}
+
+.badge-count {
+    background-color: #e2e8f0;
+    color: var(--text-main);
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.results-subtext {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+/* ==========================================================================
+   DIRECTORY LAYOUT GRID (2 COLUMNS: LABS + WIDGETS)
+   ========================================================================== */
+.lab-directory-layout {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Cards Grid (2 Columns Full Width) */
+.lab-cards-grid {
+    width: 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.lab-card {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.lab-card-thumb {
+    height: 180px;
+    background-color: #cfd4dc;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.lab-card-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumb-placeholder {
+    font-size: 11px;
+    font-weight: 800;
+    color: #64748b;
+    letter-spacing: 1px;
+}
+
+.status-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 800;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.badge-available   { background-color: #10b981; }
+.badge-full        { background-color: #f97316; }
+.badge-maintenance { background-color: #ef4444; }
+
+.category-tag {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background-color: #ffffff;
+    color: var(--text-main);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+.lab-card-body {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.lab-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.lab-location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+
+.lab-location i {
+    font-size: 7px;
+    color: var(--text-light);
+}
+
+.lab-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.lab-capacity-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-top: 1px dashed var(--border-color);
+    padding-top: 14px;
+}
+
+.capacity-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.cap-label {
+    font-size: 9.5px;
+    font-weight: 800;
+    color: var(--text-light);
+    margin-bottom: 2px;
+}
+
+.cap-value {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.btn-link-detail {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--primary-yellow);
+    text-decoration: none;
+}
+
+.lab-card-footer {
+    padding: 12px 20px 20px 20px;
+}
+
+.btn-select-lab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 11px;
+    background-color: #e2e8f0;
+    color: var(--text-main);
+    border-radius: var(--radius-sm);
+    font-size: 12.5px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-select-lab:hover {
+    background-color: var(--primary-yellow);
+    color: #000000;
+}
+
+.empty-lab-box {
+    grid-column: 1 / -1;
+    background: #ffffff;
+    border-radius: var(--radius-md);
+    padding: 32px;
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.empty-lab-box p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+/* ==========================================================================
+   RIGHT COLUMN WIDGETS
+   ========================================================================== */
+.widgets-column {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.widget-card {
+    border-radius: var(--radius-md);
+    padding: 24px;
+}
+
+/* Widget 1: Guide */
+.guide-widget {
+    background-color: #eae7e1;
+}
+
+.widget-icon-head {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #a8a29e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #78716c;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.widget-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 8px;
+}
+
+.widget-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.booking-steps-list {
+    padding-left: 18px;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 12px;
+}
+
+.booking-steps-list li strong {
+    font-size: 12.5px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.booking-steps-list li p {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.btn-sop-download {
+    font-size: 12px;
+    font-weight: 800;
+    color: #d97706;
+    text-decoration: none;
+}
+
+/* Widget 2: Help (Yellow/Gold Box) */
+.help-widget {
+    background-color: var(--primary-yellow);
+    color: #000000;
+}
+
+.help-title {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.help-desc {
+    font-size: 11.5px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+    opacity: 0.9;
+}
+
+/* Tombol kontak: putih dengan pinggiran emas */
+.help-inner-box {
+    background-color: #ffffff;
+    border: 2px solid #e0b200;
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #1f2937;
+}
+
+.help-icon-circle {
+    width: 28px;
+    height: 28px;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.help-role-label {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #946900;
+    margin-bottom: 2px;
+}
+
+.help-phone-number {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 2px;
+    color: #1f2937;
+}
+
+.help-person-name {
+    font-size: 11px;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 1200px) {
+    .lab-directory-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .widgets-column {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .lab-cards-grid,
+    .widgets-column {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-bar-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
